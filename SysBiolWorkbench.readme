@@ -1,0 +1,82 @@
+This branch is planned to be fully virtualizable.
+
+SysBiolWorkbench
+================
+A ubuntu-based virtual image is provided to run all future lab software. For now, it is a complete Ubuntu setup (SysBiolWorkbench) for virtualbox.
+The current release includes PyFRAP (python3). 
+
+VirtualBox-Image .ova file,         Link: <to be announced>
+Demo-Video showing PyFRAP "firststeps" in action, Link: <to be announced>
+
+Instruction how to install the SysBiolWorkbench (including PyFRAP)
+==================================================================
+
+After you follow the instructions, you will have: 
+
+* PyFRAP tested/migrated for python3
+* a complete user and developer environment for PyFRAP 
+* a portable+relative future-proof Linux/Ubuntu-based computer/machine which is isolated from forced (breaking) python updates  
+* pre-installed accessory programs like gmsh; helpful for developing new geometries
+
+IMPORTANT
+---------
+Ask your IT-support in any case for support, as these steps might require high administrative access to your computer. However, these steps were successfully tests by multiple group members without much hassle.
+
+Mostly these are typical VirtualBox setup steps. You should consult the official documentation at 
+
+   https://www.virtualbox.org 
+
+
+STEPS
+-----
+
+Step1. Prepare you computer BIOS settings (for VirtualBox)
+
+  a) In general, each computer vendor has a different flavor of BIOs Configuration, but this video likely applies to Lenovo laptops:
+
+  How to enable Virtualization (VT-x) in Bios Windows 10: https://www.youtube.com/watch?v=MOuTxfzCvMY
+
+
+Step2. Download and Install VirtualBox
+
+  https://www.virtualbox.org/wiki/Downloads
+
+
+Step3. VirtualBox 6.1.22 Oracle VM VirtualBox Extension Pack
+
+  Add the extension by either double-clicking in explorer. If this fails, you can manually register it in the 
+  VirtualBox Settings under the Tab "Extensions".
+   
+  You can read more under: https://www.virtualbox.org/manual/ch01.html#intro-installing
+
+
+Step4. Download our Ubuntu-based "SysBiolWorkbench - WGMUELLER" from this private owncloud-link:
+
+  It is an .ova file for VirtualBox. Link: https://owncloud.tuebingen.mpg.de/index.php/s/q6CaNpyfxGLxWEe 
+
+
+Step5. Import the .ova file into VirtualBox 
+
+   a) Clicking in the Menu Machine > Add..
+   b) Pick the .ova file downloaded before.
+
+   Read more under: https://www.virtualbox.org/manual/ch01.html#ovf
+
+   If successful, a new entry will appear in the VirtualBox machine list. It should be our workbench with PyFRAP.
+
+
+Step6. Download/Watch the PyFRAP - FirstSteps demo-video to see how to login and start PyFRAP in ubuntu.
+
+   Password: <******>
+
+   a) Note: In this new PyFRAP python3 version there is a minor glitch in the final plot tab display. Use following workaround:
+
+       The first plot-fit is initially blank. Watch the video carefully at the step where another plot
+       is added which becomes visible; the first plot/tab can be ignored.
+
+       See the demo-video at minute 15:23.
+
+Step7. This new environment for PyFRAP (python3) is still quite new, and in case you experience a BUG: 
+
+   Please attach a copy the output of the terminal, as it is the only way to understand the specific problem.
+
