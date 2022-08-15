@@ -1,0 +1,21 @@
+SRC_DIR=../pyfrp-dev-dir/pyfrp
+
+if [ $1 ]; then
+
+   SRC_DIR=$1
+   
+fi
+
+echo rsync -r --ignore-times $SRC_DIR/modules pyfrp/
+echo rsync -r --ignore-times $SRC_DIR/subclasses pyfrp/
+echo rsync -r --ignore-times $SRC_DIR/configurations pyfrp/
+echo rsync -r --ignore-times $SRC_DIR/tests pyfrp/
+echo rsync -r --ignore-times $SRC_DIR/meshfiles pyfrp/
+echo rsync -r --ignore-times $SRC_DIR/gui pyfrp/
+echo rsync -r --ignore-times $SRC_DIR/__init__.py pyfrp/
+#echo rsync -r --ignore-times $SRC_DIR/PyFRAP.py pyfrp/
+#echo rsync -r --ignore-times $SRC_DIR/PyFRAP_cmdline.py pyfrp/
+
+# Note: compare diff between dirs, for example:
+# $ diff $SRC_DIR/modules pyfrp/modules
+

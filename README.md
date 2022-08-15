@@ -17,6 +17,19 @@ PyFRAP comes with a full image analysis and simulation toolbox. In particular, P
 - Hierarchical data structure making data exchange/sharing easy
 - Comprehensive GUI, making almost all PyFRAP tools available
 
+## PyFRAP "Crystal" branch
+
+This is the most recent developmental branch of PyFRAP (python3). Notably, it includes:
+
+* PyFRAP tested/migrated to python3 (ubuntu 20.04, windows 10, macOS 10.15)
+* a portable linux/ubuntu-based virtual machine, which is enough isolated from forced (breaking) python updates  
+* pre-installed accessory programs like gmsh; helpful for developing new geometries
+* Thus, a complete user and developer environment for this new version of PyFRAP 
+
+## Installation (for gui-users, beginners)
+
+To have a tested/robust installation on all major platforms, please head over to ![SysBiolWorkbench.readme](SysBiolWorkbench.readme "SysBiolWorkbench.readme") and carefully follow the instructions.
+
 ## Installation
 
 PyFRAP can be installed in different ways. We provide installation scripts that allow an easy installation of PyFRAP in combination with Anaconda, including all necessary Python packages and external softwares. Installation instructions can be found [here](https://github.com/mueller-lab/PyFRAP/wiki/Installation#short).
@@ -24,7 +37,9 @@ PyFRAP can be installed in different ways. We provide installation scripts that 
 If you are familiar with Python and git, you can install PyFRAP via 
 
 	git clone https://github.com/mueller-lab/PyFRAP
-	
+
+        git checkout crystal	
+
 and:
 
 	python setup.py install --user

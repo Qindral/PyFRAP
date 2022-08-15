@@ -52,9 +52,9 @@ import shlex
 import platform
 
 #PyFRAP
-import pyfrp_gmsh_IO_module
-import pyfrp_misc_module
-from pyfrp_term_module import *
+from . import pyfrp_gmsh_IO_module
+from . import pyfrp_misc_module
+from .pyfrp_term_module import *
            
 #===========================================================================================================================================================================
 #Module Functions
@@ -300,7 +300,7 @@ def refineMsh(fn,debug=False):
 	os.system(gmshBin+" -v "+ str(v) + " -refine " + fn)
 	return fn
 
-def runGmsh(fn,fnOut=None,debug=False,redirect=False,fnStout=None,fnSterr=None,volSizeMax=None,dim=3):
+def runGmsh(fn,fnOut=None,debug=True,redirect=False,fnStout=None,fnSterr=None,volSizeMax=None,dim=3,gmshBin=None):
 	
 	"""Runs Gmsh generating mesh from .geo file.
 	
@@ -333,6 +333,9 @@ def runGmsh(fn,fnOut=None,debug=False,redirect=False,fnStout=None,fnSterr=None,v
 		
 	""" 
 	
+    #MUE
+	debug = True 
+
 	#Define where to put log files if necessary
 	if fnStout==None:
 		fnStout=pyfrp_misc_module.getMeshfilesDir()+'gmshLogs/gmsh.stout'
@@ -350,24 +353,34 @@ def runGmsh(fn,fnOut=None,debug=False,redirect=False,fnStout=None,fnSterr=None,v
 			fnOut=pyfrp_misc_module.win2linPath(fnOut)
 	
 	# Add Gmsh to PATH and grab gmshBin location
-	gmshBin=getGmshBin()
-	addGmshToPATHs()
-	
+	if gmshBin is None:
+		gmshBin=getGmshBin()
+		addGmshToPATHs()
+		
 	#Define which command to execute
-	cmd = gmshBin + " -v " + str(v) +" -"+str(dim)+ " -optimize -algo del3d"
-	if volSizeMax!=None:
-		cmd = cmd + " -clmax " + str(volSizeMax)
-	if fnOut!=None:
-		cmd = cmd + " -o " + fnOut + " "
-	else:
-		fnOut=fn.replace('.geo','.msh')
-	cmd = cmd+ " " + fn
+	printWarning( "Constructing gmsh command line.. gmshBin="+gmshBin )
+	
+#cmd = gmshBin + " -v " + str(v) +" -"+str(dim)+ " -optimize -algo del3d"
+	printWarning( "Constructing gmsh command line.. fn"+fn )
+	cmd = gmshBin + " " + fn + " -"+str(dim)+ " -nopopup -format msh2"
+	printWarning( "Constructing gmsh command line.. cmd="+cmd )
+	#fn1 = fn.split('/')[-1]
+	fnOut = fn.replace('.geo', '.msh')
+	#print(fnOut1)
+	#if volSizeMax!=None:
+	#cmd = cmd + " -clmax " + str(volSizeMax)
+	
+	#if fnOut!=None:
+	#	cmd = cmd + " -o " + fnOut1
+	#else:
+	#	fnOut=fn.replace('.geo','.msh')
 	
 	#Print out what will be done
-	if debug:
-		print "Will execute:"
-		print cmd
-	
+	#if debug:
+	#print("Will execute:")
+	#print(cmd)
+		       
+
 	#Split command in list for subprocess
 	args = shlex.split(cmd)
 	

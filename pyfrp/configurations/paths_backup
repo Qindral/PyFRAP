@@ -1,0 +1,4 @@
+gmshBin=/home/rm/.local/lib/python3.8/site-packages/pyfrp/executables/gmsh/bin/./gmsh
+fijiBin=/opt/Fiji.app/./ImageJ-linux64
+openscadBin=openscad
+

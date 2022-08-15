@@ -1,8 +1,8 @@
 //Parameters
-center_x=246.95;
-center_y=234.28;
-slice_height=-47.6515480548;
-radius=243.61;
+center_x=256;
+center_y=256;
+slice_height=-47.651548054848924;
+radius=300.0;
 volSize_px=40.0;
 
 //formulas

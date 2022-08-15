@@ -1,6 +1,6 @@
 //Parameters
 volSize_px=20.;                                                                   
-radius=968.181242777;
+radius=968.1812427774244;
 center_x=256;
 center_y=256;
 

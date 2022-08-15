@@ -1,22 +1,35 @@
-This branch is planned to be fully virtualizable.
+PyFRAP "Crystal" branch
+=======================
+
+This is the most recent developmental branch of PyFRAP (python3). Notably, it includes:
+
+* PyFRAP tested/migrated to python3 (ubuntu 20.04, windows 10, macOS 10.15)
+* a portable linux/ubuntu-based virtual machine, which is enough isolated from forced (breaking) python updates  
+* pre-installed accessory programs like gmsh; helpful for developing new geometries
+* Thus, a complete user and developer environment for this new version of PyFRAP 
+
+Overview
+========
+There are two main ways to install PyFRAP on your computer.
+
+1) For members of our research group, an auxillary instruction is provided under "PyFRAP-instructions-overview.pdf". The chapter "Running a FRAP-analysis - an example" contains further information how to get started.
+   
+2) Use our "SysBiolWorkbench" virtualbox image file, described below.
+
+In either case, if you are proficient in python, you should have a good starting point to analyse your experiments.
 
 SysBiolWorkbench
 ================
-A ubuntu-based virtual image is provided to run all future lab software. For now, it is a complete Ubuntu setup (SysBiolWorkbench) for virtualbox.
-The current release includes PyFRAP (python3). 
+To access the ubuntu-based virtual image, download and install the "SysBiolWorkbench" (a virtualbox image):
 
-VirtualBox-Image .ova file,                       Link: <to be announced>
-Demo-Video showing PyFRAP "firststeps" in action, Link: <to be announced>
+VirtualBox-Image .ova file,         
+  Link: https://cloud.uni-konstanz.de/index.php/s/ymaxdQYzwzs4gtW
+
+Demo-Video showing PyFRAP "firststeps" in action, 
+  Link: https://cloud.uni-konstanz.de/index.php/s/ipFbJb4rA33F4JE 
 
 Instruction how to install the SysBiolWorkbench (including PyFRAP)
 ==================================================================
-
-After you follow the instructions, you will have: 
-
-* PyFRAP tested/migrated for python3
-* a complete user and developer environment for PyFRAP 
-* a portable+relative future-proof Linux/Ubuntu-based computer/machine which is isolated from forced (breaking) python updates  
-* pre-installed accessory programs like gmsh; helpful for developing new geometries
 
 IMPORTANT
 ---------
