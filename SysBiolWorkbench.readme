@@ -5,7 +5,7 @@ SysBiolWorkbench
 A ubuntu-based virtual image is provided to run all future lab software. For now, it is a complete Ubuntu setup (SysBiolWorkbench) for virtualbox.
 The current release includes PyFRAP (python3). 
 
-VirtualBox-Image .ova file,         Link: <to be announced>
+VirtualBox-Image .ova file,                       Link: <to be announced>
 Demo-Video showing PyFRAP "firststeps" in action, Link: <to be announced>
 
 Instruction how to install the SysBiolWorkbench (including PyFRAP)
@@ -80,3 +80,8 @@ Step7. This new environment for PyFRAP (python3) is still quite new, and in case
 
    Please attach a copy the output of the terminal, as it is the only way to understand the specific problem.
 
+
+Contact
+=======
+
+Current maintainer: M. Uenalan <murat.uenalan@uni-konstanz.de>
