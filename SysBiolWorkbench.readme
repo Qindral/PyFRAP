@@ -63,9 +63,7 @@ Step3. VirtualBox 6.1.22 Oracle VM VirtualBox Extension Pack
   You can read more under: https://www.virtualbox.org/manual/ch01.html#intro-installing
 
 
-Step4. Download our Ubuntu-based "SysBiolWorkbench - WGMUELLER" from this private owncloud-link:
-
-  It is an .ova file for VirtualBox. Link: https://owncloud.tuebingen.mpg.de/index.php/s/q6CaNpyfxGLxWEe 
+Step4. Download our Ubuntu-based "SysBiolWorkbench - WGMUELLER" from the link above (SysBiolWorkbench).
 
 
 Step5. Import the .ova file into VirtualBox 
@@ -80,7 +78,7 @@ Step5. Import the .ova file into VirtualBox
 
 Step6. Download/Watch the PyFRAP - FirstSteps demo-video to see how to login and start PyFRAP in ubuntu.
 
-   Password: <******>
+   Password: FML-!"§
 
    a) Note: In this new PyFRAP python3 version there is a minor glitch in the final plot tab display. Use following workaround:
 
@@ -93,8 +91,3 @@ Step7. This new environment for PyFRAP (python3) is still quite new, and in case
 
    Please attach a copy the output of the terminal, as it is the only way to understand the specific problem.
 
-
-Contact
-=======
-
-Current maintainer: M. Uenalan <murat.uenalan@uni-konstanz.de>

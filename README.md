@@ -28,7 +28,7 @@ This is the most recent developmental branch of PyFRAP (python3). Notably, it in
 
 ## Installation (for gui-users, beginners)
 
-To have a tested/robust installation on all major platforms, please head over to ![SysBiolWorkbench.readme](SysBiolWorkbench.readme "SysBiolWorkbench.readme") and carefully follow the instructions.
+To have a tested/robust installation on all major platforms, please head over to [SysBiolWorkbench.readme](https://github.com/mueller-lab/PyFRAP/blob/crystal/SysBiolWorkbench.readme "SysBiolWorkbench.readme") and carefully follow the instructions.
 
 ## Installation
 
