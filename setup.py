@@ -190,7 +190,12 @@ class OverrideInstall(install):
 				gid=os.getgid()
 				
 			#Mode for files (everyone can read/write/execute. This is somewhat an overkill, but 0666 seems somehow not to work.)
-			mode=0777
+			
+			mode=0o777
+
+			#mode=0777
+
+			
 			
 			return uid,gid,mode
 			
@@ -661,8 +666,8 @@ class OverrideInstall(install):
 		fn=self.winToLinPath(fn)
 		
 		#Open file and enter new gmsh bin
-		with open(fn,'rb') as fPath:
-			with open(fn+"_new",'wb') as fPathNew:
+		with open(fn,'r') as fPath:
+			with open(fn+"_new",'w') as fPathNew:
 				for line in fPath:
 					if line.strip().startswith(identifier):
 						ident,path=line.split('=')
@@ -767,7 +772,7 @@ class OverrideInstall(install):
 #Check if setup.py is used to build RTD, then don't overwrite install command
 if os.environ.get('READTHEDOCS', None) == 'True':
 	
-	print "Installing on RTD, will not overwrite install command."
+	print ("Installing on RTD, will not overwrite install command.")
 	
 	setup(name='pyfrp',
 		version=version,
