@@ -1,83 +1,39 @@
-PyFRAP "Crystal" branch
-=======================
+There were some incompatibilities with PyFRAP when Python was upgraded to version 3. We are currently fixing these. In the meantime, we provide a virtual box from which you can execute PyFRAP. This includes:
+- PyFRAP tested/migrated to Python 3 (Ubuntu 20.04, Windows 10, macOS 10.15)
+- a portable Linux/Ubuntu-based virtual machine, which is sufficiently isolated from forced (breaking) python updates  
+- pre-installed accessory programs like gmsh; helpful for developing new geometries
+- a complete user and developer environment for this new version of PyFRAP
 
-This is the most recent developmental branch of PyFRAP (python3). Notably, it includes:
+Installation instructions:
 
-* PyFRAP tested/migrated to python3 (ubuntu 20.04, windows 10, macOS 10.15)
-* a portable linux/ubuntu-based virtual machine, which is enough isolated from forced (breaking) python updates  
-* pre-installed accessory programs like gmsh; helpful for developing new geometries
-* Thus, a complete user and developer environment for this new version of PyFRAP 
+Please ask your IT support for support, as high administrative access to your computer is required to set up a VirtualBox. Please also consult the official documentation at https://www.virtualbox.org
 
-Overview
-========
-To access the ubuntu-based virtual image, download and install the "SysBiolWorkbench" (a virtualbox image):
+1) Prepare your computer BIOS settings for VirtualBox
+In general, each computer vendor has a different flavor of BIOs Configuration, but this video likely applies to Lenovo laptops:
+How to enable Virtualization (VT-x) in Bios Windows 10: https://www.youtube.com/watch?v=MOuTxfzCvMY
 
-VirtualBox-Image .ova file,         
-  Link: https://cloud.uni-konstanz.de/index.php/s/ymaxdQYzwzs4gtW
+2) Download and install VirtualBox
+https://www.virtualbox.org/wiki/Downloads
 
-Demo-Video showing PyFRAP "firststeps" in action, 
-  Link: https://cloud.uni-konstanz.de/index.php/s/ipFbJb4rA33F4JE 
+3) VirtualBox 6.1.22 Oracle VM VirtualBox Extension Pack
+Download "VirtualBox 6.1.36 Oracle VM VirtualBox Extension Pack: All supported platforms " from here - https://www.virtualbox.org/wiki/Downloads
+Click on 'Tools' --> 'Preferences' --> 'Extensions' --> Select the + sign on the right side of the popup window. --> Browse to
+the downloaded extension pack 'Oracle_VM_VirtualBox_Extension_Pack-6.1.36a-152435.vbox-extpack' --> 'Open'
+You can read more at https://www.virtualbox.org/manual/ch01.html#intro-installing
 
-Instruction how to install the SysBiolWorkbench (including PyFRAP)
-==================================================================
+4) Download our Ubuntu-based VirtualBox-Image .ova file:        
+https://cloud.uni-konstanz.de/index.php/s/ymaxdQYzwzs4gtW
 
-IMPORTANT
----------
-Ask your IT-support in any case for support, as these steps might require high administrative access to your computer. However, these steps were successfully tests by multiple group members without much hassle.
+5) Import the .ova file into VirtualBox
+Double-click the *.ova file, and it opens a new setup dialogue box 'Import Virtual Appliance'
+Click 'Import' with all the default settings.
+If successful, a new entry will appear in the VirtualBox machine list. It should be our workbench with PyFRAP.
+Read more at https://www.virtualbox.org/manual/ch01.html#ovf
 
-Mostly these are typical VirtualBox setup steps. You should consult the official documentation at 
+6) Download and watch the PyFRAP - First Steps demo video to see how to login and start PyFRAP in Ubuntu:
+https://cloud.uni-konstanz.de/index.php/s/ipFbJb4rA33F4JE
+Password: FML-!"§
+In this new PyFRAP Python 3 version, there is a minor glitch in the final plot tab display. Please see the demo video at minute 15:23. The first plot fit is initially blank. Please carefully watch the video at the step where another plot is added which becomes visible; the first plot/tab can be ignored.
 
-   https://www.virtualbox.org 
-
-
-STEPS
------
-
-Step1. Prepare you computer BIOS settings (for VirtualBox)
-
-  a) In general, each computer vendor has a different flavor of BIOs Configuration, but this video likely applies to Lenovo laptops:
-
-  How to enable Virtualization (VT-x) in Bios Windows 10: https://www.youtube.com/watch?v=MOuTxfzCvMY
-
-
-Step2. Download and Install VirtualBox
-
-  https://www.virtualbox.org/wiki/Downloads
-
-
-Step3. VirtualBox 6.1.22 Oracle VM VirtualBox Extension Pack
-
-  Add the extension by either double-clicking in explorer. If this fails, you can manually register it in the 
-  VirtualBox Settings under the Tab "Extensions".
-   
-  You can read more under: https://www.virtualbox.org/manual/ch01.html#intro-installing
-
-
-Step4. Download our Ubuntu-based "SysBiolWorkbench - WGMUELLER" from the link above (SysBiolWorkbench).
-
-
-Step5. Import the .ova file into VirtualBox 
-
-   a) Clicking in the Menu Machine > Add..
-   b) Pick the .ova file downloaded before.
-
-   Read more under: https://www.virtualbox.org/manual/ch01.html#ovf
-
-   If successful, a new entry will appear in the VirtualBox machine list. It should be our workbench with PyFRAP.
-
-
-Step6. Download/Watch the PyFRAP - FirstSteps demo-video to see how to login and start PyFRAP in ubuntu.
-
-   Password: FML-!"§
-
-   a) Note: In this new PyFRAP python3 version there is a minor glitch in the final plot tab display. Use following workaround:
-
-       The first plot-fit is initially blank. Watch the video carefully at the step where another plot
-       is added which becomes visible; the first plot/tab can be ignored.
-
-       See the demo-video at minute 15:23.
-
-Step7. This new environment for PyFRAP (python3) is still quite new, and in case you experience a BUG: 
-
-   Please attach a copy the output of the terminal, as it is the only way to understand the specific problem.
-
+This new environment for PyFRAP in Python 3 is still quite new. In case you experience a bug:
+Please attach a copy the output of the terminal, so that we can understand the specific problem.
