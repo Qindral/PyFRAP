@@ -10,16 +10,6 @@ This is the most recent developmental branch of PyFRAP (python3). Notably, it in
 
 Overview
 ========
-There are two main ways to install PyFRAP on your computer.
-
-1) For members of our research group, an auxillary instruction is provided under "PyFRAP-instructions-overview.pdf". The chapter "Running a FRAP-analysis - an example" contains further information how to get started.
-   
-2) Use our "SysBiolWorkbench" virtualbox image file, described below.
-
-In either case, if you are proficient in python, you should have a good starting point to analyse your experiments.
-
-SysBiolWorkbench
-================
 To access the ubuntu-based virtual image, download and install the "SysBiolWorkbench" (a virtualbox image):
 
 VirtualBox-Image .ova file,         
