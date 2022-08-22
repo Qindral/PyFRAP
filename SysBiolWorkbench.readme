@@ -9,31 +9,39 @@ Installation instructions:
 Please ask your IT support for support, as high administrative access to your computer is required to set up a VirtualBox. Please also consult the official documentation at https://www.virtualbox.org
 
 1) Prepare your computer BIOS settings for VirtualBox
-In general, each computer vendor has a different flavor of BIOs Configuration, but this video likely applies to Lenovo laptops:
-How to enable Virtualization (VT-x) in Bios Windows 10: https://www.youtube.com/watch?v=MOuTxfzCvMY
+In general, each computer vendor has a different flavor of BIOS configuration, but here is a good overview: https://www.youtube.com/watch?v=MOuTxfzCvMY
+How to enable Virtualization (VT-x) in Bios Windows 10:
+- press Windows key + R, type "cmd", hit enter
+- type in the following and hit enter: "systeminfo.exe"
+- go down to Hyper V requirements, to the right it says "Virtualization enabled firmware"
+- there will be one of two options displayed: yes or no. If yes, continue to the next step
+- if no, virtualization must be enabled as follows
+- close the cmd and navigate to the Windows start menu (click Windows key)
+- navigate to: Settings -- Update and security -- recovery (left); displayed: advanced startup -- restart now
+- select Trouble Shoot (use navigation keys, select with enter) -- advanced options -- UEFI Firmware Settings – Restart
+- the startup menu will pop up, press F10 (Bios setup)
+- navigate with navigation keys to System Configuration, navigate to highlight Virtualization technology, hit enter
+- navigate down, to enable, hit enter
+- press F10, Exit saving changes? hit enter for yes
+- Hyper V requirements should be enabled now
 
 2) Download and install VirtualBox
-https://www.virtualbox.org/wiki/Downloads
+https://www.virtualbox.org
+- click on Download Virtualbox 6.1, navigate to VirtualBox 6.1.34 platform packages, select Windows hosts
+- click on all supported platforms, under VirtualBox 6.1.34 Oracle VM VirtualBox extension packages, to install the extension packages
 
-3) VirtualBox 6.1.22 Oracle VM VirtualBox Extension Pack
-Download "VirtualBox 6.1.36 Oracle VM VirtualBox Extension Pack: All supported platforms " from here - https://www.virtualbox.org/wiki/Downloads
-Click on 'Tools' --> 'Preferences' --> 'Extensions' --> Select the + sign on the right side of the popup window. --> Browse to
-the downloaded extension pack 'Oracle_VM_VirtualBox_Extension_Pack-6.1.36a-152435.vbox-extpack' --> 'Open'
-You can read more at https://www.virtualbox.org/manual/ch01.html#intro-installing
+3) Download, install and run our Ubuntu-based VirtualBox-Image .ova file        
+https://cloud.uni-konstanz.de/index.php/s/XYTHLDyHfGFzXmW
+- extract the file ubuntu.20.04-sysdevbiol-workbench-V03-minusvbiotext.ova to your Desktop
+- click on „import“ in the menu bar of the VB, and import the ubuntu20.04 ova-file from your Desktop
+- after importing has been done successfully, start the ova – file
+- log into the Virtual Machine with the password FML-!“§ , open terminal (right click) and direct to the PyFRAP folder, via: “cd ~/PyFRAP-python3-alexblaessle/PyFRAP/pyfrp”
+- type in “python PyFRAP.py” or “sh run.sh”
+- PyFRAP should be opened now
 
-4) Download our Ubuntu-based VirtualBox-Image .ova file:        
-https://cloud.uni-konstanz.de/index.php/s/ymaxdQYzwzs4gtW
+Please also have a look at this video to see how to run PyFRAP:
+https://cloud.uni-konstanz.de/index.php/s/2XmkW3M4jo42mKT
 
-5) Import the .ova file into VirtualBox
-Double-click the *.ova file, and it opens a new setup dialogue box 'Import Virtual Appliance'
-Click 'Import' with all the default settings.
-If successful, a new entry will appear in the VirtualBox machine list. It should be our workbench with PyFRAP.
-Read more at https://www.virtualbox.org/manual/ch01.html#ovf
-
-6) Download and watch the PyFRAP - First Steps demo video to see how to login and start PyFRAP in Ubuntu:
-https://cloud.uni-konstanz.de/index.php/s/ipFbJb4rA33F4JE
-Password: FML-!"§
 In this new PyFRAP Python 3 version, there is a minor glitch in the final plot tab display. Please see the demo video at minute 15:23. The first plot fit is initially blank. Please carefully watch the video at the step where another plot is added which becomes visible; the first plot/tab can be ignored.
 
-This new environment for PyFRAP in Python 3 is still quite new. In case you experience a bug:
-Please attach a copy the output of the terminal, so that we can understand the specific problem.
+This new environment for PyFRAP in Python 3 is still quite new. In case you experience a bug: Please attach a copy the output of the terminal, so that we can understand the problem.
