@@ -1367,7 +1367,7 @@ def buildEmbryoWizard(fn,ftype,name,nChannel=0,enc="uint16",fnDest=None,createEm
 	"""
 	
 	# Fix path
-	fn=slashToFn(fixPaFth(fn))
+	fn=slashToFn(fixPath(fn))
 	
 	# Make sure that input directory exists
 	if not os.path.isdir(fn):
