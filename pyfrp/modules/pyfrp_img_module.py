@@ -1330,8 +1330,9 @@ def radialImgHist(img,center,maxR=None,nbins=10):
 	y=Y.flatten()
 
 	# Compute radii
-	c=np.array([np.complex(xc,yc) for xc,yc in zip(x,y)])
-	centerC=np.complex(center[0],center[1])
+        # MUE: np.complex was deprecated since numpy 1.20
+	c=np.array([complex(xc,yc) for xc,yc in zip(x,y)])
+	centerC=complex(center[0],center[1])
 	r=np.abs(c-centerC)
 	
 	# Get maximum radis if not given

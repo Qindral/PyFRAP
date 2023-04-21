@@ -1701,8 +1701,10 @@ def translateNPFloat(x):
 		float: Translated float.
 
 	"""
-	
-	return np.float(x)
+
+        # MUE: np.float is deprecated since numpy 1.20
+        
+	return np.float64(x)
 		
 def getNLargest(x,N):
 	
