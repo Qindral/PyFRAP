@@ -325,8 +325,9 @@ def getCircleIdxMesh(center,radius,mesh,zmin="-inf",zmax="inf",debug=False):
 	x,y,z=mesh.getCellCenters()
 	
 	#Convert into complex numbers
-	c=np.array([np.complex(xc,yc) for xc,yc in zip(x,y)])
-	centerC=np.complex(center[0],center[1])
+        # MUE: np.complex is deprecated since numpy 1.20 (using equivalent np.cdouble)
+	c=np.array([np.cdouble(xc,yc) for xc,yc in zip(x,y)])
+	centerC=np.cdouble(center[0],center[1])
 	
 	#Get indices in Circle
 	indCircle=np.where(np.abs(c-centerC)<radius)[0]
