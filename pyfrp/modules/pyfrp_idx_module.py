@@ -326,8 +326,11 @@ def getCircleIdxMesh(center,radius,mesh,zmin="-inf",zmax="inf",debug=False):
 	
 	#Convert into complex numbers
         # MUE: np.complex is deprecated since numpy 1.20 (using equivalent np.cdouble)
-	c=np.array([np.cdouble(xc,yc) for xc,yc in zip(x,y)])
-	centerC=np.cdouble(center[0],center[1])
+        # MUE: np.cdouble( ) failed, see issue https://github.com/mueller-lab/PyFRAP/issues/3#issuecomment-1521810728
+        # MUE: np.complex replaced with complex() (Python)
+        
+	c=np.array([complex(xc,yc) for xc,yc in zip(x,y)])
+	centerC=complex(center[0],center[1])
 	
 	#Get indices in Circle
 	indCircle=np.where(np.abs(c-centerC)<radius)[0]
