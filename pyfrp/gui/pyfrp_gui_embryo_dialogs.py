@@ -73,7 +73,7 @@ class embryoDialog(pyfrp_gui_basics.basicCanvasDialog):
 	
 		
 		self.lblDataResPx = QtWidgets.QLabel("Resolution (px):", self)
-		self.lblDataResMu = QtWidgets.QLabel("Resulution (um):", self)
+		self.lblDataResMu = QtWidgets.QLabel("Resolution (um):", self)
 		
 		self.lblSliceDepth = QtWidgets.QLabel("Imaging Depth (um):", self)
 		
@@ -172,6 +172,8 @@ class embryoDialog(pyfrp_gui_basics.basicCanvasDialog):
 		self.grid.addWidget(self.qlenFrames,nRows+13,2)
 		self.grid.addWidget(self.qletStart,nRows+14,2)
 		self.grid.addWidget(self.qletEnd,nRows+15,2)
+
+		self.btnDone.clicked.connect(self.setDataResMu)
 		
 		self.showFirstDataImg()
 		
