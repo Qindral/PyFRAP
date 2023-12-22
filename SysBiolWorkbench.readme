@@ -1,8 +1,8 @@
-There were some incompatibilities with PyFRAP when Python was upgraded to version 3. We are currently fixing these. In the meantime, we provide a virtual box from which you can execute PyFRAP. This includes:
+There were some incompatibilities with PyFRAP when Python was upgraded to version 3. We therefore provide a virtual box from which you can execute PyFRAP. This includes:
 - PyFRAP tested/migrated to Python 3 (Ubuntu 20.04, Windows 10, macOS 10.15)
-- a portable Linux/Ubuntu-based virtual machine, which is sufficiently isolated from forced (breaking) python updates  
-- pre-installed accessory programs like gmsh; helpful for developing new geometries
-- a complete user and developer environment for this new version of PyFRAP
+- A portable Linux/Ubuntu-based virtual machine, which is sufficiently isolated from forced (breaking) Python updates  
+- Pre-installed accessory programs like Gmsh; helpful for developing new geometries
+- A complete user and developer environment for this new version of PyFRAP
 
 Installation instructions:
 
@@ -11,32 +11,32 @@ Please ask your IT support for support, as high administrative access to your co
 1) Prepare your computer BIOS settings for VirtualBox
 In general, each computer vendor has a different flavor of BIOS configuration, but here is a good overview: https://www.youtube.com/watch?v=MOuTxfzCvMY
 How to enable Virtualization (VT-x) in Bios Windows 10:
-- press Windows key + R, type "cmd", hit enter
-- type in the following and hit enter: "systeminfo.exe"
-- go down to Hyper V requirements, to the right it says "Virtualization enabled firmware"
-- there will be one of two options displayed: yes or no. If yes, continue to the next step
-- if no, virtualization must be enabled as follows
-- close the cmd and navigate to the Windows start menu (click Windows key)
-- navigate to: Settings -- Update and security -- recovery (left); displayed: advanced startup -- restart now
-- select Trouble Shoot (use navigation keys, select with enter) -- advanced options -- UEFI Firmware Settings – Restart
-- the startup menu will pop up, press F10 (Bios setup)
-- navigate with navigation keys to System Configuration, navigate to highlight Virtualization technology, hit enter
-- navigate down, to enable, hit enter
-- press F10, Exit saving changes? hit enter for yes
+- Press Windows key + R, type "cmd", hit enter
+- Type in the following and hit enter: "systeminfo.exe"
+- Go down to Hyper V requirements, to the right it says "Virtualization enabled firmware"
+- There will be one of two options displayed: yes or no. If yes, continue to the next step
+- If no, virtualization must be enabled as follows
+- Close the cmd and navigate to the Windows start menu (click Windows key)
+- Navigate to: Settings -- Update and security -- recovery (left); displayed: advanced startup -- restart now
+- Select Trouble Shoot (use navigation keys, select with enter) -- advanced options -- UEFI Firmware Settings – Restart
+- The startup menu will pop up, press F10 (Bios setup)
+- Navigate with navigation keys to System Configuration, navigate to highlight Virtualization technology, hit enter
+- Navigate down, to enable, hit enter
+- Press F10, Exit saving changes? hit enter for yes
 - Hyper V requirements should be enabled now
 
 2) Download and install VirtualBox
 https://www.virtualbox.org
-- click on Download Virtualbox 6.1, navigate to VirtualBox 6.1.34 platform packages, select Windows hosts
-- click on all supported platforms, under VirtualBox 6.1.34 Oracle VM VirtualBox extension packages, to install the extension packages
+- Click on Download Virtualbox 6.1, navigate to VirtualBox 6.1.34 platform packages, select Windows hosts
+- Click on all supported platforms, under VirtualBox 6.1.34 Oracle VM VirtualBox extension packages, to install the extension packages
 
 3) Download, install and run our Ubuntu-based VirtualBox-Image .ova file        
 https://cloud.uni-konstanz.de/index.php/s/XYTHLDyHfGFzXmW
-- extract the file ubuntu.20.04-sysdevbiol-workbench-V03-minusvbiotext.ova to your Desktop
-- click on „import“ in the menu bar of the VB, and import the ubuntu20.04 ova-file from your Desktop
-- after importing has been done successfully, start the ova – file
-- log into the Virtual Machine with the password FML-!“§ , open terminal (right click) and direct to the PyFRAP folder, via: “cd ~/PyFRAP-python3-alexblaessle/PyFRAP/pyfrp”
-- type in “python PyFRAP.py” or “sh run.sh”
+- Extract the file ubuntu.20.04-sysdevbiol-workbench-V03-minusvbiotext.ova to your Desktop
+- Click on „import“ in the menu bar of the VB, and import the ubuntu20.04 ova-file from your Desktop
+- After importing has been done successfully, start the ova – file
+- Log into the Virtual Machine with the password FML-!“§ , open terminal (right click) and direct to the PyFRAP folder, via: “cd ~/PyFRAP-python3-alexblaessle/PyFRAP/pyfrp”
+- Type in “python PyFRAP.py” or “sh run.sh”
 - PyFRAP should be opened now
 
 Please also have a look at this video to see how to run PyFRAP:
