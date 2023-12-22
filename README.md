@@ -1,4 +1,4 @@
-# PyFRAP: A Python based FRAP analysis tool box 
+# PyFRAP: A Python-based FRAP analysis toolbox 
 
 Fluorescence Recovery After Photobleaching (FRAP) is a common technique to assess molecular diffusion. PyFRAP is a novel simulation-based analysis software that makes use of PDE simulations to analyze FRAP experiments in 3D geometries. It uses the first post-bleach image as initial condition, making assumptions about the underlying initial conditions obsolete. PyFRAP can fit different reaction-diffusion models to FRAP data, providing quantitative information about effective diffusion.
 
@@ -17,22 +17,16 @@ PyFRAP comes with a full image analysis and simulation toolbox. In particular, P
 - Hierarchical data structure making data exchange/sharing easy
 - Comprehensive GUI, making almost all PyFRAP tools available
 
-## PyFRAP "Crystal" branch
+## PyFRAP Crystal branch
 
-This is the most recent developmental branch of PyFRAP (python3). Notably, it includes:
+This is the most recent developmental branch of PyFRAP (Python 3). It offers two options:
 
-* PyFRAP tested/migrated to python3 (ubuntu 20.04, windows 10, macOS 10.15)
-* a portable linux/ubuntu-based virtual machine, which is enough isolated from forced (breaking) python updates  
-* pre-installed accessory programs like gmsh; helpful for developing new geometries
-* Thus, a complete user and developer environment for this new version of PyFRAP 
+1) PyFRAP migrated to Python 3 (tested in Ubuntu 20.04, Windows 10/11, macOS 10.15).
+2) A portable Linux/Ubuntu-based virtual machine, which is sufficiently isolated from forced (breaking) Python updates. This option also provides pre-installed accessory programs like gmsh, which is helpful for developing new geometries.
+  
+## Installation for Option 1
 
-## Installation (for gui-users, beginners)
-
-To have a tested/robust installation on all major platforms, please head over to [SysBiolWorkbench.readme](https://github.com/mueller-lab/PyFRAP/blob/crystal/SysBiolWorkbench.readme "SysBiolWorkbench.readme") and carefully follow the instructions.
-
-## Installation
-
-PyFRAP can be installed in different ways. We provide installation scripts that allow an easy installation of PyFRAP in combination with Anaconda, including all necessary Python packages and external softwares. Installation instructions can be found [here](https://github.com/mueller-lab/PyFRAP/wiki/Installation#short).
+PyFRAP can be installed in different ways. Installation instructions can be found [here](https://github.com/mueller-lab/PyFRAP/blob/crystal/PyFRAP_instructions.pdf).
 
 If you are familiar with Python and git, you can install PyFRAP via 
 
@@ -44,23 +38,31 @@ and:
 
 	python setup.py install --user
 	
-We highly recommend installing with the *--user* option, since PyFRAP needs to read/write data files in the installation folder. In some cases, this might lead to file permission issues. For a full installation documentation, have a look at the [wiki](https://github.com/mueller-lab/PyFRAP/wiki/Installation).
+We highly recommend installing with the *--user* option, since PyFRAP needs to read/write data files in the installation folder. In some cases, this might lead to file permission issues.
+
+## Installation for Option 2 (GUI users, beginners)
+
+To have a tested/robust installation on all major platforms, please head over to [SysBiolWorkbench.readme](https://github.com/mueller-lab/PyFRAP/blob/crystal/SysBiolWorkbench.readme "SysBiolWorkbench.readme") and carefully follow the instructions.
 
 ### Requirements
 
 PyFRAP depends on 
-- numpy>=1.8.2
-- matplotlib>=1.4.3
+- pyopenssl
+- ndg-httpsclient
+- pyasn1
+- ez_setup>=0.9
+- numpy>=1.23.2
 - scipy>=0.13.3
+- matplotlib>=1.4.3
 - scikit-image>=0.11.3
-- fipy>=3.1
-- PyQT4>4.10.4
-- vtk>=5.8.0
+- FiPy>=3.1
+- PyQt5
 - colorama>=0.2.5
-- wget>=3.2
-- gmsh (compiled with TetGen Algorithm) MUST BE Version 2.14.0!
-
-Note that the installation described [here](https://github.com/mueller-lab/PyFRAP/wiki/Installation#short) installs all necessary requirements.
+- VTK>=9.2.0rc1
+- numpy-stl
+- solidpython
+- wget
+- python-bioformats
 
 ## Getting Started
 
@@ -72,16 +74,16 @@ If you are using a terminal, *cd* to your PyFRAP directory and type
 
 	python pyfrp/PyFRAP.py
 
-If you are already in a python session, you can simply run 
+If you are already in a Python session, you can simply run 
 
 	import pyfrp
 	pyfrp.main()
 
-Note that in the latter method PyFRAP's stdout might get redirected to the python shell you are executing it from.
+Note that in the latter method PyFRAP's stdout might get redirected to the Python shell you are executing it from.
 
 ### Running PyFRAP from the command line
 
-PyFRAP is a complete python package and can be imported via
+PyFRAP is a complete Python package and can be imported via
 
 ```python
 	import pyfrp
