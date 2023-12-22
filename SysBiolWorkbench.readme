@@ -6,7 +6,7 @@ There were some incompatibilities with PyFRAP when Python was upgraded to versio
 
 Installation instructions:
 
-Please ask your IT support for support, as high administrative access to your computer is required to set up a VirtualBox. Please also consult the official documentation at https://www.virtualbox.org
+Please ask your IT support for help, as high administrative access to your computer is required to set up a VirtualBox. Please also consult the official documentation at https://www.virtualbox.org
 
 1) Prepare your computer BIOS settings for VirtualBox
 In general, each computer vendor has a different flavor of BIOS configuration, but here is a good overview: https://www.youtube.com/watch?v=MOuTxfzCvMY
