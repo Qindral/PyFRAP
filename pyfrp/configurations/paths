@@ -1,4 +1,4 @@
-gmshBin=/home/rm/.local/lib/python3.8/site-packages/pyfrp/executables/gmsh/bin/./gmsh
+gmshBin=C:/Users/Jonas/Documents/GitHub/Hydrogel-Data-Analysis/PyFRAP/pyfrp/executables/gmsh/gmsh.exe
 fijiBin=/opt/Fiji.app/./ImageJ-linux64
 openscadBin=openscad
 

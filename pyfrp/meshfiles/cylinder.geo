@@ -1,8 +1,8 @@
 volSize_px=30.0;
-center_x=256;
-center_y=256;
-radius=300.0;
-height=-30.0;
+center_x=256.0;
+center_y=256.0;
+radius=1024.0;
+height=3.53356890459364;
 
 // Upper circle
 Point(1) = {center_x, center_y, 0, volSize_px}; 
